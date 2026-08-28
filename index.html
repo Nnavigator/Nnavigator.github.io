@@ -1,0 +1,834 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>R. Vann Graves, Ed.D. | Professor &amp; Executive Director, VCU Brandcenter</title>
+<!-- PRE-LAUNCH ONLY: this line hides the site from search engines. DELETE it when going fully public. -->
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="R. Vann Graves, Ed.D. is Professor and Executive Director at the VCU Brandcenter, a former agency chief creative officer, U.S. Army veteran, and writer on branding, creativity, and higher education.">
+<meta property="og:title" content="R. Vann Graves, Ed.D.">
+<meta property="og:description" content="Professor and Executive Director at the VCU Brandcenter. Former agency CCO, Army public affairs officer, and writer on branding and creative education.">
+<meta property="og:type" content="profile">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:image" content="commencement-podium.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800&family=IBM+Plex+Mono:wght@400;500&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "R. Vann Graves",
+  "honorificSuffix": "Ed.D.",
+  "jobTitle": ["Professor", "Executive Director"],
+  "worksFor": {
+    "@type": "CollegeOrUniversity",
+    "name": "VCU Brandcenter, Virginia Commonwealth University"
+  },
+  "email": "vanngraves@gmail.com",
+  "sameAs": [
+    "https://www.linkedin.com/in/vanngraves/",
+    "https://brandcenter.vcu.edu/people/vann-graves-2/"
+  ],
+  "alumniOf": [
+    "University of Pennsylvania",
+    "Harvard University",
+    "Pratt Institute",
+    "Howard University"
+  ]
+}
+</script>
+<style>
+  :root {
+    --ink: #1a1a1e;
+    --ink-soft: #26262c;
+    --paper: #fbfaf6;
+    --brass: #a97e24;
+    --brass-bright: #d9a63c;
+    --muted: #5d5d64;
+    --muted-dark: #9a9aa2;
+    --line: #e5e1d4;
+    --line-dark: #3a3a41;
+    --max: 1060px;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html { scroll-behavior: smooth; }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after { animation: none !important; transition: none !important; }
+  }
+
+  body {
+    background: var(--paper);
+    color: var(--ink);
+    font-family: "Source Serif 4", Georgia, serif;
+    font-size: 1.0625rem;
+    line-height: 1.65;
+  }
+
+  .skip-link {
+    position: absolute;
+    left: -9999px;
+    background: var(--ink);
+    color: var(--paper);
+    padding: 0.6rem 1rem;
+    z-index: 100;
+  }
+  .skip-link:focus { left: 1rem; top: 1rem; }
+
+  a { color: var(--brass); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+  a:hover { color: var(--ink); }
+  a:focus-visible, button:focus-visible {
+    outline: 2px solid var(--brass);
+    outline-offset: 3px;
+  }
+
+  .wrap { max-width: var(--max); margin: 0 auto; padding: 0 1.5rem; }
+
+  /* ---------- Nav ---------- */
+  header.site {
+    position: sticky;
+    top: 0;
+    background: var(--paper);
+    border-bottom: 1px solid var(--line);
+    z-index: 50;
+  }
+  .nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 0.85rem 1.5rem;
+    max-width: var(--max);
+    margin: 0 auto;
+  }
+  .nav .name {
+    font-family: "Archivo", sans-serif;
+    font-weight: 700;
+    font-size: 0.95rem;
+    letter-spacing: 0.02em;
+    color: var(--ink);
+    text-decoration: none;
+    white-space: nowrap;
+  }
+  .nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.1rem;
+    list-style: none;
+  }
+  .nav ul a {
+    font-family: "IBM Plex Mono", monospace;
+    font-size: 0.72rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--muted);
+    text-decoration: none;
+  }
+  .nav ul a:hover { color: var(--brass); }
+
+  /* ---------- Hero ---------- */
+  .hero {
+    background: var(--ink);
+    color: var(--paper);
+    padding: 5.5rem 0 4.5rem;
+  }
+  .hero .eyebrow {
+    font-family: "IBM Plex Mono", monospace;
+    font-size: 0.78rem;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--brass-bright);
+    margin-bottom: 1.6rem;
+  }
+  .hero h1 {
+    font-family: "Archivo", sans-serif;
+    font-weight: 800;
+    font-size: clamp(2.4rem, 6.2vw, 4.6rem);
+    line-height: 1.02;
+    letter-spacing: -0.02em;
+    text-wrap: balance;
+    max-width: 18ch;
+  }
+  .hero h1 .accent { color: var(--brass-bright); }
+  .hero .sub {
+    margin-top: 1.8rem;
+    max-width: 58ch;
+    font-size: 1.1rem;
+    color: #cfcfd4;
+  }
+  .hero .cred {
+    margin-top: 2.6rem;
+    padding-top: 1.4rem;
+    border-top: 1px solid var(--line-dark);
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem 2.5rem;
+    font-family: "IBM Plex Mono", monospace;
+    font-size: 0.75rem;
+    letter-spacing: 0.06em;
+    color: var(--muted-dark);
+  }
+  .hero .cred span b { color: var(--paper); font-weight: 500; }
+  .hero .actions { margin-top: 2.4rem; display: flex; flex-wrap: wrap; gap: 0.9rem; }
+  .btn {
+    font-family: "Archivo", sans-serif;
+    font-weight: 600;
+    font-size: 0.9rem;
+    text-decoration: none;
+    padding: 0.7rem 1.3rem;
+    border: 1px solid var(--brass-bright);
+    color: var(--brass-bright);
+    transition: background 0.15s ease, color 0.15s ease;
+  }
+  .btn.solid { background: var(--brass-bright); color: var(--ink); }
+  .btn:hover { background: var(--paper); color: var(--ink); border-color: var(--paper); }
+
+  /* ---------- Sections ---------- */
+  section { padding: 4.5rem 0; border-bottom: 1px solid var(--line); }
+  section:last-of-type { border-bottom: none; }
+
+  .sec-label {
+    font-family: "IBM Plex Mono", monospace;
+    font-size: 0.75rem;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--brass);
+    margin-bottom: 0.6rem;
+  }
+  h2 {
+    font-family: "Archivo", sans-serif;
+    font-weight: 700;
+    font-size: clamp(1.6rem, 3vw, 2.1rem);
+    letter-spacing: -0.01em;
+    margin-bottom: 2rem;
+  }
+  h3 {
+    font-family: "Archivo", sans-serif;
+    font-weight: 600;
+    font-size: 1.05rem;
+    margin: 2.2rem 0 1rem;
+  }
+  h3:first-of-type { margin-top: 0; }
+
+  .prose p + p { margin-top: 1rem; }
+  .prose { max-width: 68ch; }
+
+  .two-col {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 280px;
+    gap: 3rem;
+  }
+  .sidebar h3 { font-size: 0.95rem; margin-top: 0; }
+  .sidebar ul { list-style: none; }
+  .sidebar li {
+    padding: 0.55rem 0;
+    border-bottom: 1px solid var(--line);
+    font-size: 0.95rem;
+  }
+  .sidebar li:last-child { border-bottom: none; }
+  .sidebar .deg { font-family: "Archivo", sans-serif; font-weight: 600; }
+  .sidebar .inst { color: var(--muted); font-size: 0.9rem; display: block; }
+
+  /* ---------- Timeline ---------- */
+  .role {
+    display: grid;
+    grid-template-columns: 130px minmax(0, 1fr);
+    gap: 1.5rem;
+    padding: 1.3rem 0;
+    border-bottom: 1px solid var(--line);
+  }
+  .role:last-child { border-bottom: none; }
+  .role .dates {
+    font-family: "IBM Plex Mono", monospace;
+    font-size: 0.78rem;
+    color: var(--muted);
+    padding-top: 0.3rem;
+    white-space: nowrap;
+  }
+  .role .title { font-family: "Archivo", sans-serif; font-weight: 600; font-size: 1.02rem; }
+  .role .org { color: var(--muted); font-size: 0.95rem; }
+  .role p.desc { margin-top: 0.5rem; font-size: 0.98rem; max-width: 62ch; }
+  .role .clients {
+    margin-top: 0.4rem;
+    font-family: "IBM Plex Mono", monospace;
+    font-size: 0.74rem;
+    letter-spacing: 0.03em;
+    color: var(--muted);
+  }
+
+  /* ---------- Publications ---------- */
+  .pub {
+    padding: 1.1rem 0;
+    border-bottom: 1px solid var(--line);
+    max-width: 74ch;
+  }
+  .pub:last-child { border-bottom: none; }
+  .pub .meta {
+    font-family: "IBM Plex Mono", monospace;
+    font-size: 0.74rem;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+  .pub .meta .venue { color: var(--brass); }
+  .pub a.title-link {
+    font-family: "Archivo", sans-serif;
+    font-weight: 600;
+    font-size: 1.02rem;
+    color: var(--ink);
+    text-decoration: none;
+  }
+  .pub a.title-link:hover { color: var(--brass); }
+  .pub .pub-title {
+    font-family: "Archivo", sans-serif;
+    font-weight: 600;
+    font-size: 1.02rem;
+  }
+
+  /* ---------- Honors ---------- */
+  .honors-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 1.5rem 2.5rem;
+  }
+  .honor h3 { margin: 0 0 0.4rem; font-size: 1rem; }
+  .honor p { font-size: 0.94rem; color: var(--muted); }
+  .honor .count {
+    font-family: "Archivo", sans-serif;
+    font-weight: 800;
+    font-size: 1.8rem;
+    color: var(--brass);
+    line-height: 1;
+    margin-bottom: 0.4rem;
+  }
+
+  .plain-list { list-style: none; max-width: 68ch; }
+  .plain-list li {
+    padding: 0.6rem 0;
+    border-bottom: 1px solid var(--line);
+    font-size: 0.98rem;
+  }
+  .plain-list li:last-child { border-bottom: none; }
+  .plain-list .yrs {
+    font-family: "IBM Plex Mono", monospace;
+    font-size: 0.75rem;
+    color: var(--muted);
+    margin-left: 0.5rem;
+  }
+
+  /* ---------- Contact / footer ---------- */
+  .contact-card {
+    background: var(--ink);
+    color: var(--paper);
+    padding: 3rem 2.5rem;
+  }
+  .contact-card h2 { margin-bottom: 1rem; }
+  .contact-card p { max-width: 58ch; color: #cfcfd4; }
+  .contact-card .links {
+    margin-top: 1.8rem;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.8rem 2rem;
+    font-family: "IBM Plex Mono", monospace;
+    font-size: 0.8rem;
+  }
+  .contact-card .links a { color: var(--brass-bright); }
+  .placeholder {
+    color: var(--muted-dark);
+    border-bottom: 1px dashed var(--muted-dark);
+    cursor: help;
+  }
+
+  .portrait {
+    width: 100%;
+    aspect-ratio: 4 / 5;
+    object-fit: cover;
+    display: block;
+    margin-bottom: 1.6rem;
+  }
+  .photo-wide { margin: 3rem 0 0.5rem; }
+  .photo-wide img { width: 100%; display: block; }
+  .photo-wide figcaption {
+    font-family: "IBM Plex Mono", monospace;
+    font-size: 0.72rem;
+    letter-spacing: 0.05em;
+    color: var(--muted);
+    margin-top: 0.6rem;
+  }
+  .portrait-placeholder {
+    width: 100%;
+    aspect-ratio: 4 / 5;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 1rem;
+    border: 1px dashed var(--muted-dark);
+    color: var(--muted);
+    font-family: "IBM Plex Mono", monospace;
+    font-size: 0.75rem;
+    margin-bottom: 1.6rem;
+  }
+
+  footer.site {
+    padding: 2rem 1.5rem 3rem;
+    text-align: center;
+    font-family: "IBM Plex Mono", monospace;
+    font-size: 0.72rem;
+    color: var(--muted);
+  }
+
+  @media (max-width: 760px) {
+    .nav { flex-direction: column; align-items: flex-start; gap: 0.6rem; }
+    .two-col { grid-template-columns: 1fr; gap: 2.2rem; }
+    .role { grid-template-columns: 1fr; gap: 0.2rem; }
+    .hero { padding: 3.5rem 0 3rem; }
+    section { padding: 3rem 0; }
+  }
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site">
+  <nav class="nav" aria-label="Main">
+    <a class="name" href="#top">R. Vann Graves, Ed.D.</a>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#research">Research</a></li>
+      <li><a href="#teaching">Teaching</a></li>
+      <li><a href="#publications">Writing</a></li>
+      <li><a href="#press">Press</a></li>
+      <li><a href="#news">News</a></li>
+      <li><a href="#honors">Honors</a></li>
+      <li><a href="#service">Service</a></li>
+      <li><a href="#work">Work</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="main">
+
+  <div class="hero" id="top">
+    <div class="wrap">
+      <p class="eyebrow">Professor &amp; Executive Director</p>
+      <h1>Twenty-five years leading creative work. <span class="accent">Now sharing what I've learned.</span></h1>
+      <p class="sub">R. Vann Graves, Ed.D. directs the Brandcenter at Virginia Commonwealth University, ranked the No. 1 graduate advertising program in the U.S. by the One Club for Creativity for two consecutive years. Before academia, he rose from intern to Vice President, Creative Director at BBDO and went on to creative leadership roles at McCann, Uniworld, and J. Walter Thompson, including chief creative officer, and served as a U.S. Army public affairs officer.</p>
+      <div class="cred">
+        <span><b>Ed.D.</b> UPenn</span>
+        <span><b>A.L.M.</b> Harvard</span>
+        <span><b>M.S.</b> Pratt</span>
+        <span><b>B.B.A.</b> Howard</span>
+      </div>
+      <div class="actions">
+        <a class="btn solid" href="cv.pdf">Download CV (PDF)</a>
+        <a class="btn" href="#contact">Get in touch</a>
+      </div>
+    </div>
+  </div>
+
+  <section id="about">
+    <div class="wrap two-col">
+      <div>
+        <p class="sec-label">About</p>
+        <h2>Creative practice, academic rigor</h2>
+        <div class="prose">
+          <p>Vann Graves has spent his career at the intersection of brands and the people who build them. He started as an intern at BBDO New York in 1993 and rose to the agency's creative leadership team, art directing award-winning work for AT&amp;T, Gillette, GE, M&amp;Ms, Snickers, Visa, and Pepsi. He went on to serve as Chief Creative Officer at Uniworld Group, Group Creative Director and later EVP, Global Executive Creative Director at McCann, and Chief Creative Officer of J. Walter Thompson.</p>
+          <p>Graves enlisted after September 11, 2001. A decorated combat veteran of the Iraq War, he was a public affairs officer in the U.S. Army, reaching the rank of Captain.</p>
+          <p>Since 2018 he has led the VCU Brandcenter, a two-year graduate program in advertising, branding, and creative business leadership serving almost 200 students with a faculty and staff of more than 25. Under his leadership the Brandcenter has held tuition flat for almost a decade, acquired the Creative Circus portfolio school, secured the largest family gift in its history, launched BCX, its executive-education arm, and been ranked the top graduate program of its kind in the U.S. In 2024, Brandcenter students won the school's first D&AD New Blood Black Pencil, and in 2025 became the first team in the competition's history to win Black Pencils in back-to-back years. He served as Dean of the Cannes Lions School's Creative Academy from 2021 to 2024, now holding the title Dean Emeritus, and in 2025 became Chairman and Director of the Cannes Lions Educators Forum.</p>
+          <p>His doctoral research at the University of Pennsylvania examined how students perceive university marketing and branding, and his writing on creativity, branding, and higher education appears in Fast Company, Adweek, AdAge, and Campaign.</p>
+        </div>
+      </div>
+      <aside class="sidebar" aria-label="Photo and education">
+        <img class="portrait" src="commencement-podium.jpg" alt="Vann Graves in doctoral regalia addressing graduates and families from the podium at commencement" loading="lazy">
+        <h3>Education</h3>
+        <ul>
+          <li><span class="deg">Ed.D., Higher Education Management</span><span class="inst">University of Pennsylvania</span></li>
+          <li><span class="deg">A.L.M., Visual Arts</span><span class="inst">Harvard University</span></li>
+          <li><span class="deg">M.S., Communications Design</span><span class="inst">Pratt Institute</span></li>
+          <li><span class="deg">B.B.A., Marketing</span><span class="inst">Howard University</span></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <section id="experience">
+    <div class="wrap">
+      <p class="sec-label">Experience</p>
+      <h2>Appointments and roles</h2>
+
+      <h3>Academic leadership</h3>
+      <div class="role">
+        <div class="dates">2018 – present</div>
+        <div>
+          <div class="title">Professor and Executive Director</div>
+          <div class="org">Brandcenter at Virginia Commonwealth University, Richmond, VA</div>
+          <p class="desc">Leads strategy, curriculum, admissions, industry partnerships, and a multimillion-dollar annual operating budget for the top-ranked graduate program in advertising and branding.</p>
+        </div>
+      </div>
+      <div class="role">
+        <div class="dates">2025 – present</div>
+        <div>
+          <div class="title">Chairman and Director, Cannes Lions Educators Forum</div>
+          <div class="org">Cannes Lions International Festival of Creativity, Cannes, France</div>
+          <p class="desc">Inaugural Chairman and Director of the festival's professional development program for educators, curating learning tracks from 250+ festival sessions into classroom-ready frameworks.</p>
+        </div>
+      </div>
+      <div class="role">
+        <div class="dates">2024 – 2026</div>
+        <div>
+          <div class="title">Program Director, Institute of Advanced Advertising Studies</div>
+          <div class="org">American Association of Advertising Agencies (4A's)</div>
+          <p class="desc">Directed the 4A's multiweek professional development program for early-career agency talent, in which cross-discipline teams develop a campaign for a live client brief and compete to win the pitch.</p>
+        </div>
+      </div>
+      <div class="role">
+        <div class="dates">2023 – 2024</div>
+        <div>
+          <div class="title">Interim Associate Dean, Brand Strategy and Communication</div>
+          <div class="org">VCU School of Business, Richmond, VA</div>
+          <p class="desc">Directed brand strategy and communications for the School of Business through an organizational transition.</p>
+        </div>
+      </div>
+      <div class="role">
+        <div class="dates">2021 – 2024</div>
+        <div>
+          <div class="title">Dean, Creative Academy</div>
+          <div class="org">Cannes Lions School, Cannes, France</div>
+          <p class="desc">Redesigned and led an intensive program for 100+ young creatives over three years, selecting 30 participants annually from a global applicant pool. Named Dean Emeritus following the 2024 term.</p>
+        </div>
+      </div>
+
+      <h3>Agency leadership</h3>
+      <div class="role">
+        <div class="dates">2016 – 2018</div>
+        <div>
+          <div class="title">Chief Creative Officer</div>
+          <div class="org">J. Walter Thompson Worldwide, Atlanta, GA</div>
+          <p class="clients">Shell · U.S. Marines · Scana · U.S. Virgin Islands</p>
+        </div>
+      </div>
+      <div class="role">
+        <div class="dates">2015 – 2016</div>
+        <div>
+          <div class="title">Co-Founder</div>
+          <div class="org">FL+G</div>
+          <p class="desc">Co-founded FL+G, a full-service branding agency launched in Chattanooga; the agency later relocated to Denver when Graves joined J. Walter Thompson. Its name came out of a Campaign US reader poll.</p>
+        </div>
+      </div>
+      <div class="role">
+        <div class="dates">2011 – 2015</div>
+        <div>
+          <div class="title">EVP, Global Executive Creative Director</div>
+          <div class="org">McCann Worldgroup, New York, NY</div>
+          <p class="clients">American Airlines · Cigna · Lockheed Martin · U.S. Army</p>
+        </div>
+      </div>
+      <div class="role">
+        <div class="dates">2009 – 2011</div>
+        <div>
+          <div class="title">Group Creative Director</div>
+          <div class="org">McCann Erickson, New York, NY</div>
+          <p class="clients">MasterCard · Coca-Cola · Acuvue · U.S. Army</p>
+        </div>
+      </div>
+      <div class="role">
+        <div class="dates">2007 – 2009</div>
+        <div>
+          <div class="title">Chief Creative Officer</div>
+          <div class="org">Uniworld Group, New York, NY</div>
+          <p class="clients">Ford · Home Depot · Time Warner · U.S. Marines · 3 Musketeers</p>
+        </div>
+      </div>
+      <div class="role">
+        <div class="dates">1993 – 2007</div>
+        <div>
+          <div class="title">Vice President, Creative Director</div>
+          <div class="org">BBDO, New York, NY</div>
+          <p class="clients">AT&amp;T · Gillette · GE · M&amp;Ms · Snickers · Visa · Pepsi</p>
+        </div>
+      </div>
+
+
+      <h3>Military service</h3>
+      <div class="role">
+        <div class="dates">2001 – 2008</div>
+        <div>
+          <div class="title">Public Affairs Officer · Commander, 138th Mobile Public Affairs Detachment · Captain</div>
+          <div class="org">United States Army, U.S. and Iraq</div>
+          <p class="desc">Served in the United States Army, U.S. and Iraq. Graduate of Officer Candidate School and the Defense Information School.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="research">
+    <div class="wrap">
+      <p class="sec-label">Research</p>
+      <h2>Scholarship</h2>
+      <div class="prose">
+        <p><strong>Intent versus Perception: Varying Perspectives of University Marketing and Branding to Black Students</strong> (Ed.D. dissertation, University of Pennsylvania, 2021). This study examined the gap between what universities intend to communicate through their marketing and branding and how students actually perceive those messages, with implications for how institutions approach recruitment and belonging.</p>
+        <p><strong>Go Sell It on the Mountain: The Religions of Iconic Brands Apple, Nike, and Disney</strong> (A.L.M. thesis, Harvard University, 2014). An analysis of how iconic brands build devotion through structures that parallel religious practice.</p>
+        <p>His ongoing work sits between creative industry practice and higher education, including how creative education must adapt to AI, how universities brand themselves, and how the advertising industry develops and retains diverse talent. He was a Fulbright Specialist in Communications and Journalism at HIT Holon, Israel.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="teaching">
+    <div class="wrap">
+      <p class="sec-label">Teaching</p>
+      <h2>Courses</h2>
+      <div class="role">
+        <div class="dates">3 credits</div>
+        <div>
+          <div class="title">BRND 627 &middot; Visual Storytelling and Design for Strategists</div>
+          <div class="org">VCU Brandcenter</div>
+          <p class="desc">A production course built for strategy students, with one goal: take a story and translate it successfully to the screen. Students learn foundational production techniques and, by semester's end, can write, produce, shoot, and edit a range of commercial and viral video pieces, including short films. The course also teaches key design software so strategists carry that visual sensibility into their written and presentation work.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="publications">
+    <div class="wrap">
+      <p class="sec-label">Writing</p>
+      <h2>Selected writing</h2>
+
+      <h3>Book chapter</h3>
+      <div class="pub">
+        <p class="meta"><span class="venue">The Black Experience in Design: Identity, Expression &amp; Reflection</span> · Allworth Press · 2022</p>
+        <a class="title-link" href="https://blackexperienceindesign.com/">Another Brick in the Wall</a>
+      </div>
+
+      <h3>Articles</h3>
+      <div class="pub">
+        <p class="meta"><span class="venue">Fast Company</span> · 2025</p>
+        <a class="title-link" href="https://www.fastcompany.com/91260565/from-jackass-to-icon-how-u-s-political-branding-evolved">From jackass to icon: How U.S. political branding evolved</a>
+      </div>
+      <div class="pub">
+        <p class="meta"><span class="venue">Fast Company</span> · 2024</p>
+        <a class="title-link" href="https://www.fastcompany.com/91242426/not-so-wicked-after-all-find-authenticity-in-the-era-of-ai">Not so 'Wicked' after all: Find authenticity in the era of AI</a>
+      </div>
+      <div class="pub">
+        <p class="meta"><span class="venue">Fast Company</span> · 2024</p>
+        <a class="title-link" href="https://www.fastcompany.com/91220129/revive-resilience-in-the-face-of-the-zombie-mindset">Revive resilience in the face of the zombie mindset</a>
+      </div>
+      <div class="pub">
+        <p class="meta"><span class="venue">Fast Company</span> · 2024</p>
+        <a class="title-link" href="https://www.fastcompany.com/91181686/how-an-olympic-breakdancer-could-help-higher-ed-bust-a-move">How an Olympic breakdancer could help higher ed bust a move</a>
+      </div>
+      <div class="pub">
+        <p class="meta"><span class="venue">Adweek</span> · 2020</p>
+        <a class="title-link" href="https://www.adweek.com/brand-marketing/how-brands-can-maintain-visibility-during-an-election-year/">How brands can maintain visibility during an election year</a>
+      </div>
+      <div class="pub">
+        <p class="meta"><span class="venue">Adweek</span> · 2019</p>
+        <a class="title-link" href="https://www.adweek.com/brand-marketing/brands-still-have-a-lot-to-learn-about-diversity-and-creating-inclusive-work-environments/">Brands still have a lot to learn about diversity and creating inclusive work environments</a>
+      </div>
+      <div class="pub">
+        <p class="meta"><span class="venue">Adweek</span> · 2018</p>
+        <a class="title-link" href="https://www.adweek.com/agencies/how-my-time-in-the-army-helped-hone-my-creative-approach/">How my time in the Army helped hone my creative approach</a>
+      </div>
+      <div class="pub">
+        <p class="meta"><span class="venue">Campaign</span> · 2017</p>
+        <a class="title-link" href="https://www.campaignlive.com/article/secret-great-creative-isaccount-people/1443629">The secret to great creative is... account people?</a>
+      </div>
+      <div class="pub">
+        <p class="meta"><span class="venue">Campaign</span> · 2017</p>
+        <a class="title-link" href="https://www.campaignlive.com/article/honor-dr-king-making-holiday-action-not-just-remembrance/1420889">Honor Dr. King by making his holiday about action, not just remembrance</a>
+      </div>
+      <div class="pub">
+        <p class="meta"><span class="venue">PR Week</span> · 2016</p>
+        <a class="title-link" href="https://www.prweek.com/article/1416982/d-word">The D word</a>
+      </div>
+      <div class="pub">
+        <p class="meta"><span class="venue">Campaign</span> · 2016</p>
+        <a class="title-link" href="https://www.campaignlive.com/article/why-im-starting-own-agency/1384836">Why I'm starting my own agency</a>
+      </div>
+      <div class="pub">
+        <p class="meta"><span class="venue">AdAge</span> · 2015</p>
+        <a class="title-link" href="https://adage.com/article/agency-viewpoint/a-solution-broken-agency-model/301172">How to fix the broken agency model</a>
+      </div>
+      <div class="pub">
+        <p class="meta"><span class="venue">AdAge</span> · 2012</p>
+        <a class="title-link" href="https://adage.com/article/the-big-tent/a-foot-door-advertising-industry/236947">How I got a foot through the door of the advertising industry</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="press">
+    <div class="wrap">
+      <p class="sec-label">Press</p>
+      <h2>Selected press and interviews</h2>
+      <div class="pub">
+        <p class="meta"><span class="venue">Full Disclosure with Roben Farzad</span> · Podcast · 2024</p>
+        <a class="title-link" href="https://open.spotify.com/episode/6JnPaf1lkMVvOYElACirCk">Brandcenter's Vann Graves</a>
+      </div>
+      <div class="pub">
+        <p class="meta"><span class="venue">AdAge</span> · 2023</p>
+        <a class="title-link" href="https://adage.com/article/agency-news/why-ad-agencies-are-still-relying-portfolio-schools-hiring-inside-growing-debate/2525676">Why ad agencies are still relying on portfolio schools for hiring</a>
+      </div>
+      <div class="pub">
+        <p class="meta"><span class="venue">Adweek</span> · 2023</p>
+        <a class="title-link" href="https://www.adweek.com/agencies/how-veterans-found-a-second-career-in-advertising-and-marketing/">How veterans found a second career in advertising and marketing</a>
+      </div>
+      <div class="pub">
+        <p class="meta"><span class="venue">VCU Magazine</span> · 2023</p>
+        <a class="title-link" href="https://magazine.vcu.edu/2023-fall/the-old-choice-of-a-new-generation/">The old choice of a new generation</a>
+      </div>
+      <div class="pub">
+        <p class="meta"><span class="venue">Richmond Times-Dispatch</span> · 2019</p>
+        <a class="title-link" href="https://richmond.com/business/vcu-brandcenter-director-vann-graves-has-a-reputation-as-a-strong-thoughtful-and-effective-leader/article_c935e3c8-6e73-5a87-b508-4ed491839867.html">VCU Brandcenter director Vann Graves has a 'reputation as a strong, thoughtful and effective leader'</a>
+      </div>
+      <div class="pub">
+        <p class="meta"><span class="venue">Adweek</span> · 2018</p>
+        <a class="title-link" href="https://www.adweek.com/agencies/for-its-new-executive-director-vcu-brandcenter-taps-jwt-atlantas-vann-graves/">For its new executive director, VCU Brandcenter taps JWT Atlanta's Vann Graves</a>
+      </div>
+      <div class="pub">
+        <p class="meta"><span class="venue">Fast Company</span> · 2017</p>
+        <a class="title-link" href="https://www.fastcompany.com/40421406/how-to-make-an-ad-for-the-marines-aimed-at-recruiting-women">How to make an ad for the Marines aimed at recruiting women</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="wrap">
+      <p class="sec-label">News</p>
+      <h2>Recent highlights</h2>
+      <ul class="plain-list">
+        <li><a href="https://brandcenter.vcu.edu/news-category/awards/">25 Brandcenter students and recent alumni recognized in the 2026 Young Ones Awards</a> <span class="yrs">Mar 2026</span></li>
+        <li><a href="https://brandcenter.vcu.edu/news/brandcenter-alum-work-super-bowl-2026/">32 Brandcenter alumni contributed to Super Bowl LX commercials, the third straight year above 30</a> <span class="yrs">Feb 2026</span></li>
+        <li><a href="https://brandcenter.vcu.edu/news-category/awards/">Brandcenter students win a second consecutive D&amp;AD Black Pencil, the competition's highest honor</a> <span class="yrs">Jul 2025</span></li>
+        <li><a href="https://brandcenter.vcu.edu/news/us-top-creative-grad-program-2025/">Brandcenter named No. 1 U.S. graduate program by the One Club for the second consecutive year</a> <span class="yrs">Jun 2025</span></li>
+        <li><a href="https://brandcenter.vcu.edu/news/vann-graves-inspires-at-creativemornings-richmond/">Featured speaker at CreativeMornings Richmond on the theme of "parallel"</a> <span class="yrs">Mar 2025</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="talks">
+    <div class="wrap">
+      <p class="sec-label">Talks</p>
+      <h2>Selected talks and presentations</h2>
+      <ul class="plain-list">
+        <li>Parallels, CreativeMornings Richmond <span class="yrs">2025</span></li>
+        <li>McCann NY x VCU Mini-MBA Program, invited by Dr. Marc Johnson <span class="yrs">2024</span></li>
+        <li>The Brand of You: the importance of an authentic personal brand, Festival do Clube de Criação <span class="yrs">2022</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="honors">
+    <div class="wrap">
+      <p class="sec-label">Honors</p>
+      <h2>Awards and recognition</h2>
+      <div class="honors-grid">
+        <div class="honor">
+          <div class="count">19</div>
+          <h3>Cannes Lions</h3>
+          <p>6 Gold, 7 Silver, 6 Bronze · Titanium Lion nominee</p>
+        </div>
+        <div class="honor">
+          <div class="count">21</div>
+          <h3>One Show Pencils</h3>
+          <p>19 Gold, 2 Silver</p>
+        </div>
+        <div class="honor">
+          <div class="count">19</div>
+          <h3>London International Awards</h3>
+          <p>Including the Grand LIA for branded entertainment</p>
+        </div>
+        <div class="honor">
+          <div class="count">8</div>
+          <h3>Clio Awards</h3>
+          <p>Including a Grand Clio and Grand Digital Mobile</p>
+        </div>
+        <div class="honor">
+          <div class="count">6</div>
+          <h3>D&amp;AD Pencils</h3>
+          <p>Including Graphite for Industry Impact</p>
+        </div>
+        <div class="honor">
+          <div class="count">12</div>
+          <h3>Art Directors Club</h3>
+          <p>Including Black Cube, Campaign of the Year</p>
+        </div>
+      </div>
+      <ul class="plain-list" style="margin-top: 2.5rem;">
+        <li>Fulbright Specialist, Communications &amp; Journalism, HIT Holon, Israel</li>
+        <li>ADCOLOR Change Agent Award <span class="yrs">2006</span> and Creative Award <span class="yrs">2015</span></li>
+        <li>Adweek Project Isaac: Gravity Award (highest honor), plus wins for Creative and Event/Experience Invention</li>
+        <li>Effie Awards for Brand Experience and Media Innovation</li>
+        <li>New York Festivals: 3 Gold, 2 Bronze</li>
+        <li>Capital Region Emmy Awards, NATAS Student Achievement Award <span class="yrs">1993</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="service">
+    <div class="wrap">
+      <p class="sec-label">Service</p>
+      <h2>Boards and service to the field</h2>
+      <ul class="plain-list">
+        <li>Board Member, ANA Educational Foundation <span class="yrs">2025 – present</span></li>
+        <li>Faculty Advisory Committee, The One Club for Creativity <span class="yrs">2024 – present</span></li>
+        <li>Board Member, Institute for Contemporary Art at VCU <span class="yrs">2024 – present</span></li>
+        <li>Board Member, VPM Media Corporation <span class="yrs">2020 – present</span></li>
+        <li>Board Member, 4A's Foundation <span class="yrs">2014 – 2024</span></li>
+        <li>Board Member, Brand and Integrated Communications (BIC) Program, City College of New York <span class="yrs">2014 – 2018</span></li>
+        <li>Creative Review Committee, Ad Council <span class="yrs">2009 – 2011</span></li>
+        <li>Member, EAB Innovators Council and Fast Company Impact Council</li>
+        <li>Chair, WKU Advertising Academic Program Review Committee</li>
+        <li>Judge: One Show, One Screen, Clio Awards, Webby Awards, Effie Awards, Addy Awards, AICP Awards, New York Festivals, Adweek Project Isaac</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="work">
+    <div class="wrap">
+      <p class="sec-label">Selected work</p>
+      <h2>Signature projects</h2>
+      <div class="pub">
+        <p class="meta"><span class="venue">Disney &middot; American Airlines</span> · 2013</p>
+        <p class="pub-title">Created and named the character "Tripp" for Disney's Planes film</p>
+      </div>
+      <div class="pub">
+        <p class="meta"><span class="venue">Alpha Phi Alpha Fraternity</span> · 2005</p>
+        <p class="pub-title">Designed the brand architecture for the Alpha Phi Alpha Fraternity Centennial</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="contact-card">
+        <p class="sec-label" style="color: var(--brass-bright);">Contact</p>
+        <h2>Get in touch</h2>
+        <p>For speaking engagements, media inquiries, industry partnerships, or questions about the VCU Brandcenter.</p>
+        <div class="links">
+          <a href="mailto:vanngraves@gmail.com">vanngraves@gmail.com</a>
+          <a href="https://www.linkedin.com/in/vanngraves/">LinkedIn</a>
+          <a href="https://brandcenter.vcu.edu/people/vann-graves-2/">Brandcenter profile</a>
+          <a href="https://www.adweek.com/contributor/vann-graves/">Adweek contributor page</a>
+          <a href="https://www.campaignlive.com/author/4684/Vann-Graves">Campaign contributor page</a>
+          <a href="cv.pdf">Full CV (PDF)</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  © 2026 R. Vann Graves · Last updated August 2026
+</footer>
+
+</body>
+</html>
